@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cleartext is permitted ONLY to Muse's own tailnet upload
+     endpoint (the VM's Home Assistant / DA pattern: the phone
+     reaches the VM through the box tailnet address). Everything
+     else requires HTTPS. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">100.85.53.70</domain>
+    </domain-config>
+</network-security-config>

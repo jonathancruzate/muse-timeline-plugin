@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">Drives the phone Settings UI to run Google Maps Timeline exports for Muse, and nothing else. It taps only the Export Timeline data flow and reports a typed error instead of tapping anything it does not recognize.</string>
+</resources>
